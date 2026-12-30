@@ -1,6 +1,0 @@
-{
-  "_note": "Заглушка. Оригинальная JSON-схема storyboard из пакета tools/video-qa не была импортирована.",
-  "_see": "video-qa/SKILL.md, раздел «Storyboard completeness» и references/manifest-and-edl.md",
-  "type": "object",
-  "additionalProperties": true
-}

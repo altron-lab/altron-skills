@@ -1,42 +1,11 @@
 ---
 name: short-video-distribution
-description: "Дистрибуция коротких видео: каналы, тайминги, упаковка"
+description: Ship a finished vertical video to TikTok, YouTube Shorts, and Instagram Reels. Checks the file against each platform's limits, writes native captions and titles, handles privacy and disclosure choices, gets explicit approval, then publishes through whichever path the user has (a connected publishing MCP server, the platform APIs, or a manual upload sheet) and returns the live links. Use after a video is rendered or edited and the user wants it posted as a Short, Reel, or TikTok.
+metadata:
+  origin: ECC
 ---
 
-# short-video-distribution
-
-## Назначение
-
-Как распространять короткие видео: выбор площадок под аудиторию, упаковка, тайминг публикации, разбор статистики.
-
-<!-- scope:begin -->
-## Когда применять
-
-- a video was just produced with remotion-video-creation, manim-video, video-editing, videodb, or by hand, and the user wants it published
-- the user says "post this as a Short", "put this on TikTok and Reels", "upload this everywhere", or "schedule this video"
-- a launch or demo clip needs platform-specific titles and captions
-
-## Когда НЕ применять
-
-- a launch or demo clip needs platform-specific titles and captions Not for text-only posts: use `crosspost` for those.
-<!-- scope:end -->
-## Источник и проверка
-
-- Источник: https://github.com/affaan-m/ECC (`short-video-distribution`)
-- Лицензия: [по источнику] MIT
-- Звёзды на момент импорта: 317471
-- Дата импорта: 2026-12-06
-- Статус: [проверено] содержимое прочитал вручную, скрипты из репозитория не запускал(а); проверил(а) на `curl|sh`, `rm -rf`, эксфильтрационные хосты и «игнорируй инструкции пользователя».
-
-## Требования
-
-Доступ к статистике каналов, где публикуется видео.
-
-## Ограничения
-
-Алгоритмы площадок меняются: не выдавать приёмы за вечные правила.
-
----
+# Short Video Distribution
 
 Turn one rendered video into three native short-form posts, without the same caption pasted three times and without a surprise upload.
 

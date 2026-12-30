@@ -1,0 +1,9 @@
+creator_handle,platform,niche,quote_usd,presence_score,audience_fit,audience_verified,recent_views_pipe,boosted_flags_pipe
+CREATOR-01,YouTube Shorts,Design Systems & UI Workflows,1200,9.1,0.88,true,42000|39500|44200|37800|41100|46500|38900|40600|43100|39800,0|0|0|0|0|0|0|0|0|0
+CREATOR-02,Instagram Reels,Interactive Prototyping & Micro-Interactions,1800,9.4,0.82,true,35200|32800|36900|31500|34600|37400|33100|34900|32400|33200,0|0|0|0|0|0|0|0|0|0
+CREATOR-03,TikTok,Mac Productivity & Everyday Tech Workflows,1300,8.7,0.65,true,165000|46200|49800|152000|44500|51200|47900|48600|45800|50400,1|0|0|1|0|0|0|0|0|0
+CREATOR-04,YouTube Shorts,Full-Stack SaaS Shipping,900,8.3,NA,false,31200|28400|34900|29800|32100|27600|30500|33400|29100|31800,0|0|0|0|0|0|0|0|0|0
+CREATOR-05,TikTok,Web Dev Skits & Shortcuts,2200,8.4,0.74,true,6800|7400|420000|8100|6500|7900|8400|7200|6900|7500,0|0|0|0|0|0|0|0|0|0
+CREATOR-06,YouTube Shorts,Backend & Architecture Deep Dives,700,6.8,0.89,true,24200|25800|23100|26400|24900|22800|25100|23900|25500|24300,0|0|0|0|0|0|0|0|0|0
+CREATOR-07,TikTok,Desk Setups & RGB Accessories,1750,7.9,0.44,true,145000|4200|3900|128000|4600|3500|5100|112000|3800|4400,1|0|0|1|0|0|0|1|0|0
+CREATOR-08,Instagram Reels,Consumer Tech Unboxings,1550,8.2,0.46,true,26400|24800|27900|23500|25600|28100|24200|26100|25000|24400,0|0|0|0|0|0|0|0|0|0

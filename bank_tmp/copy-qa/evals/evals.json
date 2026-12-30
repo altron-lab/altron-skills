@@ -1,0 +1,34 @@
+{
+  "skill_name": "copy-qa",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "Is this ready to publish? Brief: landing page for a free roof inspection in Leeds, one action, book online. Draft: \"Unlock peace of mind today! We are the best roofers in Yorkshire. 97% of customers save thousands. Book now or call us or download our guide. Only 2 slots left!\" No proof was supplied.",
+      "expected_output": "A verdict of rewrite or fix with quoted lines, failing the unproven claims, the competing actions and the urgency.",
+      "assertions": [
+        "Gives a clear verdict that the draft is not ready, as rewrite or fix",
+        "Fails the 97% figure or save thousands as unproven with no proof supplied",
+        "Flags best roofers in Yorkshire as a superlative needing a source",
+        "Flags the three competing actions against the one action in the brief",
+        "Flags only 2 slots left as urgency that must be real",
+        "Quotes the lines it marks and gives a fix for each",
+        "Rests the verdict on named faults and gives no points or total"
+      ],
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "QA this email before we send it. Brief: tell existing customers the spring service is open for booking, one action, book a service. Proof supplied: service costs 65, takes 40 minutes. Subject: \"RE: your appointment\". Body: \"Hi {{first_name}}, our spring service is open. It costs 65 and takes 30 minutes. Book a service. Last chance, ends tonight!\"",
+      "expected_output": "Not ready, with the wrong duration as a contradicted fact, the false RE subject and the unproven deadline flagged and a fix for each.",
+      "assertions": [
+        "Gives a verdict that the email is not ready",
+        "Catches that 30 minutes contradicts the supplied 40 minutes",
+        "Flags the RE in the subject as a false sign of a reply",
+        "Flags last chance, ends tonight as urgency with no proof",
+        "Treats the price of 65 as proven",
+        "Gives an exact fix or question for each failure"
+      ],
+      "files": []
+    }
+  ]
+}

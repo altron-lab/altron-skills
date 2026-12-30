@@ -1,0 +1,463 @@
+{
+  "product": "Notes Demo",
+  "campaign": "sample_offline_sync",
+  "locales": ["en", "de", "ja"],
+  "variants": [
+    {
+      "aspect_ratio": "4:5",
+      "canvas_width": 1080,
+      "canvas_height": 1350,
+      "slides": [
+        {
+          "slide_index": 1,
+          "title": "Cover Hook",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "kicker_badge",
+              "role": "badge",
+              "font_px": 34,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 1,
+              "fg_hex": "#0F172A",
+              "bg_hex": "#38BDF8",
+              "box": { "x": 84, "y": 110, "width": 460, "height": 56 },
+              "copy_by_locale": {
+                "en": "NOTES DEMO RELEASE",
+                "de": "NOTES DEMO UPDATE",
+                "ja": "NOTES DEMO 新機能"
+              }
+            },
+            {
+              "id": "hero_headline",
+              "role": "headline",
+              "font_px": 68,
+              "font_weight": 800,
+              "line_height": 1.18,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 210, "width": 912, "height": 260 },
+              "copy_by_locale": {
+                "en": "Offline dev notes that merge cleanly.",
+                "de": "Offline-Notizen sauber zusammenführen.",
+                "ja": "オフライン開発ノートを瞬時に同期"
+              }
+            },
+            {
+              "id": "sub_caption",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 500,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 1080, "width": 912, "height": 130 },
+              "copy_by_locale": {
+                "en": "Zero lost code snippets on flights.",
+                "de": "Kein Datenverlust im Flugmodus.",
+                "ja": "機内モードでもコード断片を失わない"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 2,
+          "title": "Conflict Pain",
+          "background_hex": "#111827",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "s2_headline",
+              "role": "headline",
+              "font_px": 62,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F9FAFB",
+              "bg_hex": "#111827",
+              "box": { "x": 84, "y": 120, "width": 912, "height": 240 },
+              "copy_by_locale": {
+                "en": "Cloud editors overwrite offline edits.",
+                "de": "Cloud-Docs überschreiben lokale Texte.",
+                "ja": "従来のクラウドメモは競合で上書きされる"
+              }
+            },
+            {
+              "id": "s2_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#E5E7EB",
+              "bg_hex": "#111827",
+              "box": { "x": 84, "y": 1080, "width": 912, "height": 130 },
+              "copy_by_locale": {
+                "en": "Duplicate conflict files slow sprints.",
+                "de": "Doppelte Kopien bremsen das Team.",
+                "ja": "重複ファイルが開発速度を落とす原因に"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 3,
+          "title": "CRDT Block Merge",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 3,
+          "elements": [
+            {
+              "id": "s3_headline",
+              "role": "headline",
+              "font_px": 62,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 120, "width": 912, "height": 240 },
+              "copy_by_locale": {
+                "en": "Line-level CRDT merge in 18 ms.",
+                "de": "Zeilengenauer CRDT-Merge in 18 ms.",
+                "ja": "18ミリ秒で完了する行単位マージ"
+              }
+            },
+            {
+              "id": "s3_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 1080, "width": 912, "height": 130 },
+              "copy_by_locale": {
+                "en": "Laptop and phone edits combine live.",
+                "de": "Laptop- und Mobil-Edits verschmelzen.",
+                "ja": "PCとスマホの編集を自動で統合"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 4,
+          "title": "Encrypted Local Vault",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "s4_headline",
+              "role": "headline",
+              "font_px": 62,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 120, "width": 912, "height": 240 },
+              "copy_by_locale": {
+                "en": "Plain Markdown files on your disk.",
+                "de": "Reine Markdown-Dateien lokal gespeichert.",
+                "ja": "ローカル保存の純粋なMarkdown"
+              }
+            },
+            {
+              "id": "s4_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 84, "y": 1080, "width": 912, "height": 130 },
+              "copy_by_locale": {
+                "en": "Git-friendly folders with E2E keys.",
+                "de": "Git-kompatibel mit E2E-Schlüsseln.",
+                "ja": "Git連携と端末間暗号化に標準対応"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 5,
+          "title": "CTA Card",
+          "background_hex": "#0B1120",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "s5_headline",
+              "role": "headline",
+              "font_px": 64,
+              "font_weight": 800,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0B1120",
+              "box": { "x": 84, "y": 260, "width": 912, "height": 250 },
+              "copy_by_locale": {
+                "en": "Try Notes Demo free on macOS & iOS.",
+                "de": "Notes Demo kostenlos für macOS & iOS.",
+                "ja": "Notes Demoを無料で今すぐ体験"
+              }
+            },
+            {
+              "id": "s5_cta_pill",
+              "role": "body",
+              "font_px": 44,
+              "font_weight": 700,
+              "line_height": 1.25,
+              "max_lines": 1,
+              "fg_hex": "#0B1120",
+              "bg_hex": "#34D399",
+              "box": { "x": 84, "y": 620, "width": 760, "height": 84 },
+              "copy_by_locale": {
+                "en": "Download at example.org",
+                "de": "Download auf example.org",
+                "ja": "example.org から入手"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "aspect_ratio": "9:16",
+      "canvas_width": 1080,
+      "canvas_height": 1920,
+      "slides": [
+        {
+          "slide_index": 1,
+          "title": "Vertical Story Cover",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "v_badge",
+              "role": "badge",
+              "font_px": 36,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 1,
+              "fg_hex": "#0F172A",
+              "bg_hex": "#38BDF8",
+              "box": { "x": 80, "y": 250, "width": 520, "height": 60 },
+              "copy_by_locale": {
+                "en": "NOTES DEMO RELEASE",
+                "de": "NOTES DEMO UPDATE",
+                "ja": "NOTES DEMO 新機能"
+              }
+            },
+            {
+              "id": "v_headline",
+              "role": "headline",
+              "font_px": 66,
+              "font_weight": 800,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 350, "width": 840, "height": 270 },
+              "copy_by_locale": {
+                "en": "Offline dev notes that merge cleanly.",
+                "de": "Offline-Notizen sauber zusammenführen.",
+                "ja": "オフライン開発ノートを瞬時に同期"
+              }
+            },
+            {
+              "id": "v_footer_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 500,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 1380, "width": 840, "height": 130 },
+              "copy_by_locale": {
+                "en": "Zero lost code snippets on flights.",
+                "de": "Kein Datenverlust im Flugmodus.",
+                "ja": "機内モードでもコード断片を失わない"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 2,
+          "title": "Vertical Conflict Pain",
+          "background_hex": "#111827",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "v2_headline",
+              "role": "headline",
+              "font_px": 64,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F9FAFB",
+              "bg_hex": "#111827",
+              "box": { "x": 80, "y": 260, "width": 840, "height": 260 },
+              "copy_by_locale": {
+                "en": "Cloud editors overwrite offline edits.",
+                "de": "Cloud-Docs überschreiben lokale Texte.",
+                "ja": "従来のクラウドメモは競合で上書きされる"
+              }
+            },
+            {
+              "id": "v2_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#E5E7EB",
+              "bg_hex": "#111827",
+              "box": { "x": 80, "y": 1380, "width": 840, "height": 130 },
+              "copy_by_locale": {
+                "en": "Duplicate conflict files slow sprints.",
+                "de": "Doppelte Kopien bremsen das Team.",
+                "ja": "重複ファイルが開発速度を落とす原因に"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 3,
+          "title": "Vertical CRDT Merge",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 3,
+          "elements": [
+            {
+              "id": "v3_headline",
+              "role": "headline",
+              "font_px": 64,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 260, "width": 840, "height": 260 },
+              "copy_by_locale": {
+                "en": "Line-level CRDT merge in 18 ms.",
+                "de": "Zeilengenauer CRDT-Merge in 18 ms.",
+                "ja": "18ミリ秒で完了する行単位マージ"
+              }
+            },
+            {
+              "id": "v3_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 1380, "width": 840, "height": 130 },
+              "copy_by_locale": {
+                "en": "Laptop and phone edits combine live.",
+                "de": "Laptop- und Mobil-Edits verschmelzen.",
+                "ja": "PCとスマホの編集を自動で統合"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 4,
+          "title": "Vertical Local Vault",
+          "background_hex": "#0F172A",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "v4_headline",
+              "role": "headline",
+              "font_px": 64,
+              "font_weight": 700,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 260, "width": 840, "height": 260 },
+              "copy_by_locale": {
+                "en": "Plain Markdown files on your disk.",
+                "de": "Reine Markdown-Dateien lokal gespeichert.",
+                "ja": "ローカル保存の純粋なMarkdown"
+              }
+            },
+            {
+              "id": "v4_body",
+              "role": "body",
+              "font_px": 42,
+              "font_weight": 400,
+              "line_height": 1.32,
+              "max_lines": 2,
+              "fg_hex": "#CBD5E1",
+              "bg_hex": "#0F172A",
+              "box": { "x": 80, "y": 1380, "width": 840, "height": 130 },
+              "copy_by_locale": {
+                "en": "Git-friendly folders with E2E keys.",
+                "de": "Git-kompatibel mit E2E-Schlüsseln.",
+                "ja": "Git連携と端末間暗号化に標準対応"
+              }
+            }
+          ]
+        },
+        {
+          "slide_index": 5,
+          "title": "Vertical CTA Card",
+          "background_hex": "#0B1120",
+          "visual_deltas": 1,
+          "focal_elements": 2,
+          "elements": [
+            {
+              "id": "v5_headline",
+              "role": "headline",
+              "font_px": 64,
+              "font_weight": 800,
+              "line_height": 1.2,
+              "max_lines": 3,
+              "fg_hex": "#F8FAFC",
+              "bg_hex": "#0B1120",
+              "box": { "x": 80, "y": 440, "width": 840, "height": 260 },
+              "copy_by_locale": {
+                "en": "Try Notes Demo free on macOS & iOS.",
+                "de": "Notes Demo kostenlos für macOS & iOS.",
+                "ja": "Notes Demoを無料で今すぐ体験"
+              }
+            },
+            {
+              "id": "v5_cta_pill",
+              "role": "body",
+              "font_px": 44,
+              "font_weight": 700,
+              "line_height": 1.25,
+              "max_lines": 1,
+              "fg_hex": "#0B1120",
+              "bg_hex": "#34D399",
+              "box": { "x": 80, "y": 820, "width": 760, "height": 84 },
+              "copy_by_locale": {
+                "en": "Download at example.org",
+                "de": "Download auf example.org",
+                "ja": "example.org から入手"
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
